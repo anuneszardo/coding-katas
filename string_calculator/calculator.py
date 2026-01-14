@@ -40,7 +40,6 @@ def tokenize(expression: str):
             if current_number:
                 tokens.append(int(current_number))
                 current_number = ""
-
             if char in "-*/":
                 if char == '-':
                     is_minus = True
